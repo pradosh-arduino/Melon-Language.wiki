@@ -10,6 +10,8 @@
 
 [Timers](https://github.com/pradosh-arduino/Melon-Language/wiki/7.-Timers)
 
+[Loops and Goto](https://github.com/pradosh-arduino/Melon-Language/wiki/Loops-and-Goto)
+
 [Conditions](https://github.com/pradosh-arduino/Melon-Language/wiki/8.-Conditions)
 
 [Heap](https://github.com/pradosh-arduino/Melon-Language/wiki/9.-Heap)
