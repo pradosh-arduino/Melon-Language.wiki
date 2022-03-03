@@ -1,1 +1,1 @@
-![Introduction](https://github.com/pradosh-arduino/Melon-Language/wiki/2.-Introduction)
+[Introduction](https://github.com/pradosh-arduino/Melon-Language/wiki/2.-Introduction)
