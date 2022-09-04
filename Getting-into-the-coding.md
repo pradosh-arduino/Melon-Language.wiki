@@ -28,7 +28,7 @@ At first we type `{` because that defines the start of the file, without it the 
 | %0b    | New line        | (\n) |
 | %0c    | Carriage return | (\r) |
 | %0d    | Tab             | (\t) |
-| %0e    | Verical tab     | (\v) |
+| %0e    | Vertical tab    | (\v) |
 | %0f    | Backspace       | (\b) |
 | %1a    | Double Quotes   | (")  |
 | %1b    | Single Quote    | (')  |
