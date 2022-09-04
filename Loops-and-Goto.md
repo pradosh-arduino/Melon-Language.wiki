@@ -4,14 +4,14 @@ a loop is a sequence of instructions that is continually repeated
 Let's say you need to make a script that adds a number infinitely. you can use `goto` for that here is a example
 
 the code you want to loop:
-```
+```js
 {
     +
     ;
 }
 ```
 here is how you add a loop:
-```
+```js
 {
     +
     ;
@@ -24,7 +24,7 @@ here is how you add a loop:
 the `goto \n start` will make the script run forever
 
 you can even use goto with timers like this:
-```
+```js
 {
     +
     ;
@@ -37,7 +37,7 @@ you can even use goto with timers like this:
 }
 ```
 even you can exit the script by using:
-```
+```js
 {
     +
 
