@@ -16,6 +16,10 @@
 
 [Conditions](https://github.com/pradosh-arduino/Melon-Language/wiki/Conditions)
 
-[Graphics](https://github.com/pradosh-arduino/Melon-Language/wiki/10.-Graphics)
+[Graphics](https://github.com/pradosh-arduino/Melon-Language/wiki/Graphics)
 
-[Package System](https://github.com/pradosh-arduino/Melon-Language/wiki/11.-Package-System)
+[Package System](https://github.com/pradosh-arduino/Melon-Language/wiki/Package-System)
+
+---
+
+[Setup Melon Language for Windows Terminal](https://github.com/pradosh-arduino/Melon-Language/wiki/Windows-Terminal)
