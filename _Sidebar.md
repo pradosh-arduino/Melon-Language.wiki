@@ -14,8 +14,6 @@
 
 [Conditions](https://github.com/pradosh-arduino/Melon-Language/wiki/8.-Conditions)
 
-[Heap](https://github.com/pradosh-arduino/Melon-Language/wiki/9.-Heap)
-
 [Graphics](https://github.com/pradosh-arduino/Melon-Language/wiki/10.-Graphics)
 
 [Package System](https://github.com/pradosh-arduino/Melon-Language/wiki/11.-Package-System)
