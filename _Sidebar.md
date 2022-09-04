@@ -4,8 +4,6 @@
 
 [Variables](https://github.com/pradosh-arduino/Melon-Language/wiki/4.-Variables)
 
-[Basic Calculations](https://github.com/pradosh-arduino/Melon-Language/wiki/5.-Basic-Calculations)
-
 [Advanced Calculations](https://github.com/pradosh-arduino/Melon-Language/wiki/6.-Advanced-Calculation)
 
 [Timers](https://github.com/pradosh-arduino/Melon-Language/wiki/7.-Timers)
