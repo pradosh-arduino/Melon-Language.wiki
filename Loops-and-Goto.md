@@ -1,6 +1,6 @@
 a loop is a sequence of instructions that is continually repeated
 
-# using Loops
+# Goto Loops
 Let's say you need to make a script that adds a number infinitely. you can use `goto` for that here is a example
 
 the code you want to loop:
@@ -48,3 +48,12 @@ even you can exit the script by using:
     ;
 }
 ```
+
+# For Loops
+The for loop syntax is:
+```js
+    for i=0; i-10; i=+1
+        // Code here
+    fo-end
+```
+`i` stands for variable name. `i-10` means `0 till 10` equivalent to `i<10` in C. the `i=+1` stands for increment `i` by 1 equivalent to `i++` in C
