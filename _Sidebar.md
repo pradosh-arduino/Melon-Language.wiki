@@ -6,7 +6,7 @@
 
 [Advanced Calculations](https://github.com/pradosh-arduino/Melon-Language/wiki/6.-Advanced-Calculation)
 
-[Casting](
+[Casting](https://github.com/pradosh-arduino/Melon-Language/wiki/Casting)
 
 [Timers](https://github.com/pradosh-arduino/Melon-Language/wiki/7.-Timers)
 
