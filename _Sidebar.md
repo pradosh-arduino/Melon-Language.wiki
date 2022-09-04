@@ -12,6 +12,8 @@
 
 [Loops and Goto](https://github.com/pradosh-arduino/Melon-Language/wiki/Loops-and-Goto)
 
+[Functions](https://github.com/pradosh-arduino/Melon-Language/wiki/functions)
+
 [Conditions](https://github.com/pradosh-arduino/Melon-Language/wiki/8.-Conditions)
 
 [Graphics](https://github.com/pradosh-arduino/Melon-Language/wiki/10.-Graphics)
