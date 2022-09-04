@@ -1,7 +1,7 @@
 # Timers
 Say your running a code like this:
 
-```
+```lua
 {
     +
     ;
@@ -10,7 +10,7 @@ Say your running a code like this:
 
 and the code exits soo quickly you can use `sleep` to stop the current thread for a particular amount of time like this
 
-```
+```lua
 {
     +
     ;
