@@ -37,7 +37,7 @@ you can even use goto with timers like this:
 }
 ```
 even you can exit the script by using:
-```js
+```lua
 {
     +
 
