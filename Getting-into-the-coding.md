@@ -32,6 +32,6 @@ At first we type `{` because that defines the start of the file, without it the 
 | %0f    | Backspace       | (\b) |
 | %1a    | Double Quotes   | (")  |
 | %1b    | Single Quote    | (')  |
-| %1c    | Backslash       | (\)  |
+| %1c    | Backslash       | (\\)  |
 | %%     |  Percentage     | (%)  |
 
