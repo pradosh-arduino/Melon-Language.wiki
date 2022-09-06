@@ -4,6 +4,7 @@ If you want to add Melon Language to Environment variables, So you can use it an
 ![ev1](https://user-images.githubusercontent.com/69463173/188602404-1a28bbf0-b6e8-42c0-bbbb-f41f556178fe.PNG)
 
 **Step 2:** Click `Environment Variables...`
+
 ![ev2](https://user-images.githubusercontent.com/69463173/188602718-e2c51f7d-450f-4156-96b5-6dee73c99171.PNG)
 
 **Step 3:** Scroll until you find path and click `Edit`
