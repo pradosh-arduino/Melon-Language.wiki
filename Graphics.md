@@ -1,6 +1,3 @@
-# Graphics
-Let's say you need to print a word but you feel convert is slow and not reliable you can use `println, printf, colour, set-cursor-pos`
-
 ## println
 If you want to print a word and goto next line you can use println here is an example
 ```
