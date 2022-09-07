@@ -1,13 +1,13 @@
 ## println
 If you want to print a word and goto next line you can use println here is an example
-```
+```js
 {
     println
     "Hello%0aWorld!"
 }
 ```
 but make sure you import graphics, if not use this
-```
+```js
 {
     importl
     graphics
@@ -19,7 +19,7 @@ but make sure you import graphics, if not use this
 
 ## printf
 If you want to print a word you can use printf here is an example
-```
+```js
 {
     importl
     graphics
