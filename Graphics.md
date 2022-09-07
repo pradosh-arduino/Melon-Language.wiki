@@ -21,6 +21,9 @@ but make sure you import graphics, if not use this
 If you want to print a word you can use printf here is an example
 ```
 {
+    importl
+    graphics
+
     printf
     "Hello%0aWorld!"
 }
