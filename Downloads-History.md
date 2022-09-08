@@ -1,4 +1,4 @@
-![a](https://img.shields.io/github/downloads/pradosh-arduino/Melon-Language/v2.7.1/total?style=for-the-badge)
+![a](https://img.shields.io/github/downloads/pradosh-arduino/Melon-Language/v2.7.1/total?style=flat-square)
 
 ![a](https://img.shields.io/github/downloads/pradosh-arduino/Melon-Language/v2.7.0/total?style=for-the-badge)
 
