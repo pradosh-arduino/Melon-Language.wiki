@@ -9,4 +9,10 @@ variable is a names memory location which stores data. Melon has 3 data types th
 hex Test = 3E ? Locked = false
 ```
 
-we can use the same for `string` and `bool`. the `hex` stands for hexadecimal and then the name of your variable then we type `=` to assign a value to the variable. declaration is not possible in melon. then we have `Locked` which makes the variable editable or not if it was `Locked = true` the variable is a constant if not it's dynamic 
+we can use the same for `string` and `bool`. the `hex` stands for hexadecimal and then the name of your variable then we type `=` to assign a value to the variable. declaration is not possible in melon. then we have `Locked` which makes the variable editable or not if it was `Locked = true` the variable is a constant if not it's dynamic
+
+---
+Good Practice : **Always delete a variable at the end of the code**
+```lua
+delete <varName>
+```
