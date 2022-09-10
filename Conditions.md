@@ -1,10 +1,57 @@
-(VERY BASIC)
 # If conditions
-let's say that you need to check if the address that is on cursor position is same as a value so we can do this
+So you have 2 variable let's say those are:
+```lua
+hex hello = 3F ? Locked = false
+hex world = 3F ? Locked = false
 ```
-{
-    if
-    3E
-}
+and you want to check if it's equal or not so we do:
+```lua
+if(hello == world)
+   println
+   "Equal"
+if-end
 ```
-So it basically checks if the value on cursor position is `3E` if yes it will print `true` if not it will print `false`
+but there is no else conditions, if you want to get opposite output just use `!=`
+```lua
+if(hello != world)
+   println
+   "Not%0aEqual"
+if-end
+```
+
+# Hex Variable Operators
+Hex Variable Operators are:
+```lua
+==
+```
+```lua
+!=
+```
+```lua
+>=
+```
+```lua
+<=
+```
+```lua
+>
+```
+```lua
+<
+```
+
+# String Variable Operators
+```lua
+==
+```
+```lua
+!=
+```
+
+# Bool Variable Operators
+```lua
+==
+```
+```lua
+!=
+```
