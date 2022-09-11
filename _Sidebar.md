@@ -32,4 +32,6 @@
 
 [Setup Environment CLI for Melon Language on Windows](https://github.com/pradosh-arduino/Melon-Language/wiki/Enviroinment-CLI)
 
+# Other
+
 [Downloads History](https://github.com/pradosh-arduino/Melon-Language/wiki/Downloads-History)
