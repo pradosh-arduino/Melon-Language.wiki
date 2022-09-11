@@ -37,4 +37,4 @@
 [Downloads History](https://github.com/pradosh-arduino/Melon-Language/wiki/Downloads-History)
 
 ---
-![Wiki](https://profile-counter.glitch.me/pradosh-arduino/Melon-Language/wiki/count.svg)
+![Wiki](https://profile-counter.glitch.me/pradosh-arduino/Melon-Language/count.svg)
