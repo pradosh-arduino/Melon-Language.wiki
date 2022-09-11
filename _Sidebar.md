@@ -1,6 +1,8 @@
-### 🍉 Melon Language Wikipedia
+<p style="text-align: center;">
+🍉 Melon Language Wikipedia
 
-#### 😉 Simple, 💾 Low Level, 👨‍💻 PPL
+😉 Simple, 💾 Low Level, 👨‍💻 PPL
+</p>
 
 ## Requirements
 <a href="https://git-scm.com/download/win" target="_blank">[External] Git</a>
