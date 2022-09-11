@@ -2,7 +2,7 @@
 <h3 align="center">🍉 Melon Language Wikipedia</h3>
 <h4 align="center">😉 Simple, 💾 Low Level, 👨‍💻 PPL</h4>
 </p>
-
+---
 ## Requirements
 <a href="https://git-scm.com/download/win" target="_blank">[External] Git</a>
 
