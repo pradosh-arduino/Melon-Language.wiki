@@ -1,3 +1,5 @@
+### 🍉 Melon Language
+#### 😉 Simple, 💾 Low Level, 👨‍💻 PPL
 
 ## Requirements
 <a href="https://git-scm.com/download/win" target="_blank">[External] Git</a>
