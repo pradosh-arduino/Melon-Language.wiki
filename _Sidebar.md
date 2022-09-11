@@ -1,7 +1,7 @@
 <p style="text-align: center;">
 🍉 Melon Language Wikipedia
 
-😉 Simple, 💾 Low Level, 👨‍💻 PPL
+<h4 align="center">😉 Simple, 💾 Low Level, 👨‍💻 PPL</h2>
 </p>
 
 ## Requirements
