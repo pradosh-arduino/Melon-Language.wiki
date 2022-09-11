@@ -1,6 +1,6 @@
 <p style="text-align: center;">
 <h4 align="center">🍉 Melon Language Wikipedia</h4>
-<h4 align="center">😉 Simple, 💾 Low Level, 👨‍💻 PPL</h4>
+<h5 align="center">😉 Simple, 💾 Low Level, 👨‍💻 PPL</h5>
 </p>
 
 ## Requirements
