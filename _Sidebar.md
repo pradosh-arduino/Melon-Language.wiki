@@ -3,7 +3,7 @@
 
 [C# Runtime](https://dotnet.microsoft.com/en-us/download)
 
----
+# Coding & Learning
 [Introduction](https://github.com/pradosh-arduino/Melon-Language/wiki/Introduction)
 
 [Getting Into the coding](https://github.com/pradosh-arduino/Melon-Language/wiki/Getting-into-the-coding)
@@ -26,7 +26,7 @@
 
 [Package System](https://github.com/pradosh-arduino/Melon-Language/wiki/Package-System)
 
----
+# Configuration
 
 [Setup Melon Language for Windows Terminal](https://github.com/pradosh-arduino/Melon-Language/wiki/Windows-Terminal)
 
