@@ -1,9 +1,6 @@
-<div style="text-align: center;">
-
-### 🍉 Melon Language
+### 🍉 Melon Language Wikipedia
 
 #### 😉 Simple, 💾 Low Level, 👨‍💻 PPL
-</div>
 
 ## Requirements
 <a href="https://git-scm.com/download/win" target="_blank">[External] Git</a>
