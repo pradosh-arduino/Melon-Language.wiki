@@ -1,7 +1,7 @@
 # Requirements
-[Git](https://git-scm.com/download/win)
+[[External] Git](https://git-scm.com/download/win)[newtab]
 
-[C# Runtime](https://dotnet.microsoft.com/en-us/download)
+[[External] C# Runtime](https://dotnet.microsoft.com/en-us/download)[newtab]
 
 # Coding & Learning
 [Introduction](https://github.com/pradosh-arduino/Melon-Language/wiki/Introduction)
