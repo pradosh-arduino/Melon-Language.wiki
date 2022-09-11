@@ -37,4 +37,4 @@
 [Downloads History](https://github.com/pradosh-arduino/Melon-Language/wiki/Downloads-History)
 
 ---
-![Wiki](https://api.tricked.pro/badge?user=https://github.com/pradosh-arduino/Melon-Language/wiki&label=Wiki+Views)
+![Wiki](https://profile-counter.glitch.me/pradosh-arduino/Melon-Language/wiki/count.svg)
