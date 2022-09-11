@@ -1,9 +1,10 @@
-# Requirements
+
+## Requirements
 <a href="https://git-scm.com/download/win" target="_blank">[External] Git</a>
 
 <a href="https://dotnet.microsoft.com/en-us/download" target="_blank">[External] C# Runtime</a>
 
-# Coding & Learning
+## Coding & Learning
 [Introduction](https://github.com/pradosh-arduino/Melon-Language/wiki/Introduction)
 
 [Getting Into the coding](https://github.com/pradosh-arduino/Melon-Language/wiki/Getting-into-the-coding)
@@ -26,12 +27,12 @@
 
 [Package System](https://github.com/pradosh-arduino/Melon-Language/wiki/Package-System)
 
-# Configuration
+## Configuration
 
 [Setup Melon Language for Windows Terminal](https://github.com/pradosh-arduino/Melon-Language/wiki/Windows-Terminal)
 
 [Setup Environment CLI for Melon Language on Windows](https://github.com/pradosh-arduino/Melon-Language/wiki/Enviroinment-CLI)
 
-# Other
+## Other
 
 [Downloads History](https://github.com/pradosh-arduino/Melon-Language/wiki/Downloads-History)
