@@ -9,6 +9,4 @@
 5. This language can both compile and interpret
 6. It is very beginner friendly
 
-# Setup
-Here are the steps for setting it up > https://github.com/pradosh-arduino/Melon-Language#setup
 
