@@ -42,7 +42,7 @@ even you can exit the script by using:
     +
 
     goto
-    end
+    last
 
     // this code will not run
     ;
