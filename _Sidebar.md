@@ -23,6 +23,8 @@
 
 [Timers](https://github.com/pradosh-arduino/Melon-Language/wiki/Timers)
 
+[Compilation](https://github.com/pradosh-arduino/Melon-Language/wiki/Compilation)
+
 [Loops and Goto](https://github.com/pradosh-arduino/Melon-Language/wiki/Loops-and-Goto)
 
 [Functions](https://github.com/pradosh-arduino/Melon-Language/wiki/functions)
