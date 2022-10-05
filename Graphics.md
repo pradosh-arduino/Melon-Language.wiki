@@ -1,13 +1,29 @@
 ## println
 If you want to print a word and goto next line you can use println here is an example
-```js
+```c
 {
     println
     "Hello%0aWorld!"
 }
 ```
+## casting variables
+```c
+{
+    println
+    {test}
+}
+```
+## casting variables with format
+```c
+{
+    println
+    {test.hex}
+}
+```
+It prints the value in hexadecimal format.
+
 but make sure you import graphics, if not use this
-```js
+```c
 {
     importl
     graphics
