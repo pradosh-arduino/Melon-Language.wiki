@@ -31,7 +31,7 @@
 
 [Conditions](https://github.com/pradosh-arduino/Melon-Language/wiki/Conditions)
 
-[Importing Files and Lib](https://github.com/pradosh-arduino/Melon-Language/wiki/Import)
+[Importing Files and Library](https://github.com/pradosh-arduino/Melon-Language/wiki/Import)
 
 [Graphics](https://github.com/pradosh-arduino/Melon-Language/wiki/Graphics)
 
