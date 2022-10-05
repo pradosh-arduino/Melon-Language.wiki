@@ -16,3 +16,7 @@ Good Practice : **Always delete the variable at the end of the code**
 ```lua
 delete <varName>
 ```
+or
+```lua
+delete <var1>, <var1>
+```
