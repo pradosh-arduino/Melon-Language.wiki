@@ -1,13 +1,13 @@
 In melon there is 3 types of import `importl, importf, importb`
 
-# importl
+## importl
 If you want to import libraries you can do that with importl (l - stands for library)
 ```lua
 importl
 graphics
 ```
 
-# importf
+## importf
 If you want to import other melon files you can do that (f - stands for file)
 example: you have main.mlf and hello.mlf
 main.mlf
@@ -16,7 +16,7 @@ importf
 hello
 ```
 
-# importb
+## importb
 If you want to import binary file which has addresses to the melon you can do that
 ```lua
 importb
