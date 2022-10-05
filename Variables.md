@@ -1,5 +1,5 @@
 # What are variables?
-variable is a names memory location which stores data. Melon has 3 data types they are `string`, `hex`, `bool`
+variable is a named memory location which stores data. Melon has 3 data types they are `string`, `hex`, `bool`
 
 # How to use it?
  **Step: 1:** Open Melon Language CLI and create a new project
