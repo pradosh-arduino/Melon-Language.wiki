@@ -1,3 +1,5 @@
+![a](https://img.shields.io/github/downloads/pradosh-arduino/Melon-Language/v2.8.0/total?style=flat-square)
+
 ![a](https://img.shields.io/github/downloads/pradosh-arduino/Melon-Language/v2.7.3/total?style=flat-square)
 
 ![a](https://img.shields.io/github/downloads/pradosh-arduino/Melon-Language/v2.7.2/total?style=flat-square)
