@@ -20,4 +20,15 @@ OR
 
 **Step 1:** Open `cmd.exe` and type `setx path "<path/to/melon_language.exe>"`
 
+**WARNING:** This Method replaces the last variable of the path, make sure you have a empty value at the end Like:
+```
+%PATH%=C:\Windows;C:\
+```
+if it was like that the last, in our case `C:\` will be replaced with Melon's Path
+
+if it was like this:
+```
+%PATH%=C:\Windows;C:\;
+```
+You are good to go!
 
