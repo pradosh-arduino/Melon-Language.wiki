@@ -24,7 +24,7 @@ OR
 ```
 %PATH%=C:\Windows;C:\
 ```
-if it was like that the last, in our case `C:\` will be replaced with Melon's Path
+if it was like that, in our case `C:\` will be replaced with Melon's Path
 
 if it was like this:
 ```
