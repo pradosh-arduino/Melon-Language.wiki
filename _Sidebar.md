@@ -11,8 +11,6 @@
 <a href="https://dotnet.microsoft.com/en-us/download" target="_blank">[External] C# Runtime</a>
 
 ## Coding & Learning
-[Introduction](https://github.com/pradosh-arduino/Melon-Language/wiki/Introduction)
-
 [Getting Into the coding](https://github.com/pradosh-arduino/Melon-Language/wiki/Getting-into-the-coding)
 
 [Variables](https://github.com/pradosh-arduino/Melon-Language/wiki/Variables)
