@@ -10,6 +10,8 @@
 
 <a href="https://dotnet.microsoft.com/en-us/download" target="_blank">[External] C# Runtime</a>
 
+[Architecture and OS that Melon Supports](https://github.com/pradosh-arduino/Melon-Language#-hardware)
+
 ## Coding & Learning
 [Getting Into the coding](https://github.com/pradosh-arduino/Melon-Language/wiki/Getting-into-the-coding)
 
