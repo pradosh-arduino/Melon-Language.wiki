@@ -10,7 +10,7 @@ There is only single line comments in melon language and it is done by typing `/
     graphics
 }
 ```
-[⚠ WARNING ]: Melon Language does **NOT** allow comments in side of the code
+![e](https://img.shields.io/static/v1?label=&message=%E2%9A%A0%20WARNING%20:&color=yellow) Melon Language does **NOT** allow comments in side of the code
 ```lua
 {
    importl // we use this to import library in melon
