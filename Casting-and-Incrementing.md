@@ -1,10 +1,10 @@
-# Casting
+## Casting
 to cast a variable use like this:
 ```js
 <nameToChange> = {<nameToCast>}
 ```
-
-# Increment
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
+## Increment
 To Increment a variable with a value use:
 ```lua
 =+
