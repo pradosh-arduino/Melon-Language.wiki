@@ -11,7 +11,7 @@ hex Test = 3E ? Locked = false
 
 we can use the same for `string` and `bool`. the `hex` stands for hexadecimal and then the name of your variable then we type `=` to assign a value to the variable. declaration is not possible in melon. then we have `Locked` which makes the variable editable or not if it was `Locked = true` the variable is a constant if not it's dynamic
 
----
+[---](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
 Good Practice : **Always delete the variable at the end of the code**
 ```lua
 delete <varName>
