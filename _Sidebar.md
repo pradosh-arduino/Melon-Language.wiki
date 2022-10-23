@@ -51,9 +51,12 @@
 
 [Setup Environment CLI for Melon Language on Windows](https://github.com/pradosh-arduino/Melon-Language/wiki/Enviroinment-CLI)
 
-## Upcoming features
-[TODO List](https://github.com/pradosh-arduino/Melon-Language/wiki/todo)
-
 ## Other
 
 [Downloads History](https://github.com/pradosh-arduino/Melon-Language/wiki/Downloads-History)
+
+<h4 align="center">✨ WOW! You are at the end! now you are a Melon 🍉 programmer! Claim your badge!</h4>
+
+<p align="center"><a href="https://github.com/pradosh-arduino/Melon-Language"><img src="https://nuag9x4nt640.runkit.sh" alt="Melon"></a></p>
+
+Copy Paste: `[![Melon](https://nuag9x4nt640.runkit.sh)](https://github.com/pradosh-arduino/Melon-Language/)`
