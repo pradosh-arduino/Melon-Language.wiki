@@ -52,7 +52,7 @@
 [Setup Environment CLI for Melon Language on Windows](https://github.com/pradosh-arduino/Melon-Language/wiki/Enviroinment-CLI)
 
 ## Upcoming features
-[TODO List](ttps://github.com/pradosh-arduino/Melon-Language/wiki/todo)
+[TODO List](https://github.com/pradosh-arduino/Melon-Language/wiki/todo)
 
 ## Other
 
