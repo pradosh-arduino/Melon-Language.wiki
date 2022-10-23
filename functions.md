@@ -1,4 +1,4 @@
-# Functions
+## Functions
 the syntax for functions is:
 ```lua
 function funcName
@@ -6,7 +6,8 @@ function funcName
 end
 ```
 
-# Calling Functions
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
+## Calling Functions
 ```lua
 test~()
 ```
