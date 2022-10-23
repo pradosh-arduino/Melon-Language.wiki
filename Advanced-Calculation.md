@@ -1,4 +1,4 @@
-# Calculations
+## Calculations
 Lets say you want to calculate `48*24-6+2` No need of calculator just type this is CLI
 ```js
 > calc
