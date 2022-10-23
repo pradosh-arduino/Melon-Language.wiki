@@ -1,8 +1,9 @@
-# Before Getting into this
+## Before Getting into this
  **you must know the basics of a programming language**
+
  First we need to learn about all commands/instruction that melon can do, but right now let's try to print `Hello World!` and explain the code on the way
 
-# Printing `Hello World!`
+## Printing `Hello World!`
  **Step 1:** Create a new project with `Melon_Language --new-project <path/to/your/project>`
 
  **Step 2:** Open `main.mlf`
@@ -21,7 +22,7 @@
 
 At first we type `{` because that defines the start of the file, without it the interpreter will show you an error. then we type `importl` which stands for "import library" which imports a specific library, for `Hello World!` we need `graphics` library so we import it. then we type `println` which stands for "print line" which prints a text with new line, then we specify the text to print in our case it's `Hello World!` but interpreter doesn't handle spaces inside strings so we use `%0a` for space.
 
-# Char Set
+## Char Set
 
 | String |      Name       |      |
 |--------|-----------------|------|
