@@ -1,6 +1,8 @@
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
 ## What are variables?
 variable is a named memory location which stores data. Melon has 3 data types they are `string`, `hex`, `bool`
 
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
 ## How to use it?
  **Step: 1:** Open Melon Language CLI and create a new project
  
