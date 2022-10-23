@@ -11,7 +11,7 @@ if(hello == world)
    "Equal"
 if-end
 ```
-but there is no else conditions, if you want to get opposite output just use `!=`
+but there is no else conditions, if you want to get opposite output just use `!=` (user opposite operator instead of else)
 ```lua
 if(hello != world)
    println
