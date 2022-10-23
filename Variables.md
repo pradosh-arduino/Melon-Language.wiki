@@ -1,7 +1,7 @@
-# What are variables?
+## What are variables?
 variable is a named memory location which stores data. Melon has 3 data types they are `string`, `hex`, `bool`
 
-# How to use it?
+## How to use it?
  **Step: 1:** Open Melon Language CLI and create a new project
  
  **Step: 2** let's say we want to create a hexadecimal variable, we should do:
