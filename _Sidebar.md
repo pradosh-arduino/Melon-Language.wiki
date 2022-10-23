@@ -55,7 +55,7 @@
 
 [Downloads History](https://github.com/pradosh-arduino/Melon-Language/wiki/Downloads-History)
 
-<h4 align="center">✨ WOW! You are at the end! now you are a Melon 🍉 programmer! Claim your badge!</h4>
+<h3 align="center">✨ WOW! You are at the end! now you are a Melon 🍉 programmer! Claim your badge!</h4>
 
 <p align="center"><a href="https://github.com/pradosh-arduino/Melon-Language"><img src="https://nuag9x4nt640.runkit.sh" alt="Melon"></a></p>
 
