@@ -1,4 +1,4 @@
-# Timers
+## Timers
 Say your running a code like this:
 
 ```lua
