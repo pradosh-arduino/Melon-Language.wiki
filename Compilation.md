@@ -1,13 +1,14 @@
 **_Melon language interprets the file and compiles it into a melon language executable (.mle)_**
 
-# Compilation
+## Compilation
 Use `compile-script` like
 ```lua
 > compile-script
 ```
 to compile your script, if it finds any error it will terminate.
 
-# Running a compiled file
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
+## Running a compiled file
 Use `run-binary` like
 ```lua
 > run-binary
