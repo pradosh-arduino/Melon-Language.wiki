@@ -1,4 +1,5 @@
 # Before Getting into this
+ **you must know the basics of a programming language**
  First we need to learn about all commands/instruction that melon can do, but right now let's try to print `Hello World!` and explain the code on the way
 
 # Printing `Hello World!`
@@ -32,6 +33,6 @@ At first we type `{` because that defines the start of the file, without it the 
 | %0f    | Backspace       | (\b) |
 | %1a    | Double Quotes   | (")  |
 | %1b    | Single Quote    | (')  |
-| %1c    | Backslash       | (\\)  |
+| %1c    | Backslash       | (\\) |
 | %%     |  Percentage     | (%)  |
 
