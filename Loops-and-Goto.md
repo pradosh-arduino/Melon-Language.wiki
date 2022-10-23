@@ -1,6 +1,6 @@
 a loop is a sequence of instructions that is continually repeated
 
-# Goto Loops
+## Goto Loops
 Let's say you need to make a script that adds a number infinitely. you can use `goto` for that here is a example
 
 the code you want to loop:
@@ -49,7 +49,8 @@ even you can exit the script by using:
 }
 ```
 
-# For Loops
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
+## For Loops
 The for loop syntax is:
 ```js
     for i=0; i-10; i=+1
