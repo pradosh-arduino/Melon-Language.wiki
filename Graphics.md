@@ -6,14 +6,14 @@ If you want to print a word and goto next line you can use println here is an ex
     "Hello%0aWorld!"
 }
 ```
-## casting variables
+### casting variables
 ```c
 {
     println
     {test}
 }
 ```
-## casting variables with format
+### casting variables with format
 ```c
 {
     println
@@ -33,6 +33,7 @@ but make sure you import graphics, if not use this
 }
 ```
 
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
 ## printf
 If you want to print a word you can use printf here is an example
 ```js
@@ -45,6 +46,7 @@ If you want to print a word you can use printf here is an example
 }
 ```
 
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
 ## colour
 If you want to change the colour of the background or foreground colour use colour
 here is a chart of all colour numbers
@@ -74,6 +76,7 @@ here is a chart of all colour numbers
 }
 ```
 
+![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
 ## set-cursor-pos
 it sets the cursor pos
 `set-cursor-pos <next line> x, y`
