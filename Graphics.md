@@ -67,8 +67,12 @@ here is a chart of all colour numbers
 | White|15|
 | Yellow|14|
 
-here is a example:
-in Melon CLI type `colour` then do `0, 2` so basically `<foreground_num>, <background_num>`
+- Example
+```lua
+{
+    colour 0, 2
+}
+```
 
 ## set-cursor-pos
 it sets the cursor pos
