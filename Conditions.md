@@ -1,4 +1,4 @@
-# If conditions
+## If conditions
 So you have 2 variable let's say those are:
 ```lua
 hex hello = 3F ? Locked = false
@@ -19,7 +19,7 @@ if(hello != world)
 if-end
 ```
 
-# Hex Variable Operators
+### Hex Variable Operators
 Hex Variable Operators are:
 ```lua
 ==
@@ -40,7 +40,7 @@ Hex Variable Operators are:
 <
 ```
 
-# String Variable Operators
+### String Variable Operators
 ```lua
 ==
 ```
@@ -48,7 +48,7 @@ Hex Variable Operators are:
 !=
 ```
 
-# Bool Variable Operators
+### Bool Variable Operators
 ```lua
 ==
 ```
