@@ -51,10 +51,18 @@ even you can exit the script by using:
 
 ![sep](https://github.com/pradosh-arduino/Melon-Language/blob/main/seperator.png)
 ## For Loops
-The for loop syntax is:
+- `For` Loop Syntax
 ```js
     for i=0; i-10; i=+1
         // Code here
     fo-end
 ```
 `i` stands for variable name. `i-10` means `0 till 10` equivalent to `i<10` in C. the `i=+1` stands for increment `i` by 1 equivalent to `i++` in C
+
+- For Loops are also castable
+**Example:**
+```js
+    for i={hexvar1}; i-{hexvar2}; i=+1
+        // Code here
+    fo-end
+```
