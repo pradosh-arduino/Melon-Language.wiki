@@ -1,5 +1,5 @@
 <p style="text-align: center;">
-<h3 align="center">🍉 Melon Language Wikipedia</h3>
+<h3 align="center">🍉 Melon Language Wiki</h3>
 <h4 align="center">😉 Simple, 💾 Low Level, 👨‍💻 PPL</h4>
 </p>
 
